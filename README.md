@@ -1,2 +1,2 @@
 # MENTAL SANDWICH!
-coming soon.
+coming soon
